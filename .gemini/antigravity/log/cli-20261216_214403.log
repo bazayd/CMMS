@@ -120,3 +120,4 @@ I1216 21:44:03.769820     306 manager.go:107] Migration [MIGRATION_ID_PERMISSION
 I1216 21:44:03.769853     306 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
 I1216 21:44:08.768154     364 auth_status_telemetry.go:81] [auth-status] reason=license_required rpc=get_auth_status valid=false
 I1216 21:50:03.314749     785 model_configs.go:239] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1216 21:55:03.315419    1133 model_configs.go:239] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
