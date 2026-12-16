@@ -1,0 +1,163 @@
+I1214 20:09:51.900906      37 server.go:2994] Starting language server process with pid 1773
+I1214 20:09:51.935182      37 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1214 20:09:51.945065      37 server.go:3069] Language server version: 2.38.0
+I1214 20:09:51.945122      37 server.go:1404] Language server will attempt to listen on host 0.0.0.0
+I1214 20:09:51.962061      37 server.go:1419] Language server listening on random port at 39847 for HTTPS (gRPC)
+I1214 20:09:51.962525      37 server.go:1427] Language server listening on random port at 34999 for HTTP
+I1214 20:09:52.034007      37 adc.go:93] Attempting to load ADC credentials for Hub Mode
+I1214 20:09:52.042644      37 auth_provider.go:1806] [AuthProvider] SetWIFProvider called with wifProvider: ""
+I1214 20:09:52.042702      37 auth_provider.go:1725] [AuthProvider] SetProjectID called with projectID: ""
+I1214 20:09:52.042712      37 auth_provider.go:1733] [AuthProvider] SetLocation called with location: ""
+I1214 20:09:52.042720      37 auth_provider.go:1756] [AuthProvider] SetUserTier called with userTier: "", tierDisplayName: ""
+I1214 20:09:52.043198      37 composite_token_storage.go:149] Using file-based token storage because no D-Bus session bus detected
+I1214 20:09:52.043276      37 composite_token_storage.go:149] Using file-based token storage because no D-Bus session bus detected
+I1214 20:09:52.108614      37 http_helpers.go:1034] Failed to make code assist backend request (https://businessaicode.googleapis.com/v1beta:fetchLicenses): {
+  "error": {
+    "code": 403,
+    "message": "Your application is authenticating by using local Application Default Credentials. The businessaicode.googleapis.com API requires a quota project, which is not set by default. To learn how to set your quota project, see https://cloud.google.com/docs/authentication/adc-troubleshooting/user-creds .",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/618104708054",
+          "service": "businessaicode.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Your application is authenticating by using local Application Default Credentials. The businessaicode.googleapis.com API requires a quota project, which is not set by default. To learn how to set your quota project, see https://cloud.google.com/docs/authentication/adc-troubleshooting/user-creds ."
+      }
+    ]
+  }
+}
+W1214 20:09:52.116510      37 auth_client_mdm_policy.go:190] CDE seamless auth bootstrap: failed to fetch licenses: failed to FetchLicenses: PERMISSION_DENIED (code 403): Your application is authenticating by using local Application Default Credentials. The businessaicode.googleapis.com API requires a quota project, which is not set by default. To learn how to set your quota project, see https://cloud.google.com/docs/authentication/adc-troubleshooting/user-creds .
+I1214 20:09:52.136839      53 model_configs.go:239] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1214 20:09:52.148672      22 http_helpers.go:1034] Failed to make code assist backend request (https://businessaicode.googleapis.com/v1beta:fetchLicenses): {
+  "error": {
+    "code": 403,
+    "message": "Your application is authenticating by using local Application Default Credentials. The businessaicode.googleapis.com API requires a quota project, which is not set by default. To learn how to set your quota project, see https://cloud.google.com/docs/authentication/adc-troubleshooting/user-creds .",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "businessaicode.googleapis.com",
+          "consumer": "projects/618104708054"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Your application is authenticating by using local Application Default Credentials. The businessaicode.googleapis.com API requires a quota project, which is not set by default. To learn how to set your quota project, see https://cloud.google.com/docs/authentication/adc-troubleshooting/user-creds ."
+      }
+    ]
+  }
+}
+W1214 20:09:52.149194      22 auth_client_mdm_policy.go:190] CDE seamless auth bootstrap: failed to fetch licenses: failed to FetchLicenses: PERMISSION_DENIED (code 403): Your application is authenticating by using local Application Default Credentials. The businessaicode.googleapis.com API requires a quota project, which is not set by default. To learn how to set your quota project, see https://cloud.google.com/docs/authentication/adc-troubleshooting/user-creds .
+I1214 20:09:52.241214      83 store_client.go:615] summary store: starting background reconciliation (trigger=empty_on_open)
+I1214 20:09:52.241291      83 store_client.go:644] summary store: reconcile func returned 0 records, skipping
+I1214 20:09:52.264123      37 server.go:3478] Generated and saved persistent installation UUID: bdb78c2a-a5cd-4c03-8ef0-a2358b93e5b3
+I1214 20:09:52.273014      37 remote_control_naming.go:130] Generated and saved default remote control hostname: cs-156706163134-default-frozen-corona
+I1214 20:09:52.279764      37 auth_store.go:180] Using file-based secret storage at /home/brandon_arriaga/.config/antigravity/plugin-secrets.json
+I1214 20:09:52.279831      37 auth_store.go:180] Using file-based secret storage at /home/brandon_arriaga/.config/antigravity/plugin-secrets.json
+I1214 20:09:52.289062     114 migrate.go:49] Migration marker /home/brandon_arriaga/.gemini/config/.migrated does not exist. Attempting migration from AppDataDir /home/brandon_arriaga/.gemini/antigravity.
+I1214 20:09:52.295172     114 migrate.go:157] Migration complete, marked with /home/brandon_arriaga/.gemini/config/.migrated
+W1214 20:09:52.291430      37 defaults.go:715] failed to get cs path: cs path /usr/bin/cs invalid
+I1214 20:09:52.297246      37 manager.go:172] Creating trajectory store manager with proto store and SQLite store
+I1214 20:09:52.358697     144 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1214 20:09:52.359008     144 manager.go:113] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] starting
+I1214 20:09:52.360189     144 project_uris_migration.go:42] Starting ProjectUrisMigration
+I1214 20:09:52.360268     144 manager.go:133] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] completed successfully in 78.542µs
+I1214 20:09:52.362109     144 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1214 20:09:52.363670     144 manager.go:113] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] starting
+I1214 20:09:52.367052     144 plugin_enablement_migration.go:64] Seeded plugin enablement for 2 plugin(s) into config.json
+I1214 20:09:52.367087     144 manager.go:133] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] completed successfully in 2.845891ms
+I1214 20:09:52.367551     144 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1214 20:09:52.367732     144 manager.go:113] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] starting
+I1214 20:09:52.370738     144 manager.go:133] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] completed successfully in 234.057µs
+W1214 20:09:52.374894     144 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1214 20:09:52.374939     144 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1214 20:09:52.374978     144 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1214 20:09:52.375322     144 manager.go:113] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] starting
+I1214 20:09:52.376819     144 manager.go:133] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] completed successfully in 381.409µs
+I1214 20:09:52.378917     144 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1214 20:09:52.378948     144 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1214 20:09:52.379143     144 manager.go:113] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] starting
+I1214 20:09:52.382683     144 manager.go:133] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] completed successfully in 94.253µs
+I1214 20:09:52.383158     144 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1214 20:09:52.383406     144 manager.go:113] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] starting
+I1214 20:09:52.387589     144 manager.go:133] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] completed successfully in 461.649µs
+I1214 20:09:52.388209     144 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1214 20:09:52.388238     144 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1214 20:09:52.897507      37 server.go:2533] Serving UI bundle from embedded assets
+I1214 20:09:52.905723     305 server.go:5586] Auth succeeded, refreshing features and managers
+I1214 20:09:52.905797     305 server.go:5609] State refresh took 0ms
+I1214 20:09:52.905854     305 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1214 20:09:52.906106      37 server.go:5006] Wrote hub discovery file: /home/brandon_arriaga/.gemini/antigravity/daemon/hub_34999.json
+I1214 20:09:52.906166     305 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1214 20:09:52.906184     305 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1214 20:09:52.906196     305 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1214 20:09:52.906253     305 server.go:5654] Retroactive projects migration enabled: false
+I1214 20:09:52.906167      37 server.go:4579] initialized server successfully in 978.126009ms
+I1214 20:09:52.909841     321 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1214 20:09:52.910217     321 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1214 20:09:52.910236     321 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1214 20:09:52.910246     321 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1214 20:09:52.910019     305 projects_migration.go:597] No conversations found, marking projects migration as complete
+I1214 20:09:52.912079     321 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1214 20:09:52.912673     321 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1214 20:09:52.912722     321 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1214 20:09:52.912735     321 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1214 20:09:52.912747     321 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1214 20:09:52.912952     321 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1214 20:09:52.912969     321 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1214 20:09:52.912979     321 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1214 20:09:52.916891     360 reconcile_summaries.go:94] [Summaries] reconcile checked 0 conversations, restored 0, cached 0, skipped 0, dropped 0, cancelled false in 0ms (resident: 0 -> 0)
+I1214 20:09:52.938829     321 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1214 20:09:52.939005     321 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1214 20:09:52.939019     321 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1214 20:09:52.939029     321 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1214 20:09:52.939204     408 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1214 20:09:52.939552     408 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1214 20:09:52.939595     408 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1214 20:09:52.939764     408 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1214 20:09:52.939779     408 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1214 20:09:52.939939     408 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+W1214 20:09:52.939991     408 lin_plugin_migration.go:120] LinPluginMigration: depot path "/google/src/files/head/depot/google3/learning/agents/jetski/lin" is not accessible, will retry on next pass: stat /google/src/files/head/depot/google3/learning/agents/jetski/lin: no such file or directory
+I1214 20:09:52.940022     408 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1214 20:09:52.940037     408 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1214 20:09:52.940184     408 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1214 20:09:52.940224     408 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1214 20:09:52.940235     408 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1214 20:09:52.940419     408 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1214 20:09:52.940460     408 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1214 20:09:52.940610     408 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1214 20:09:52.940627     408 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1214 20:09:52.940770     408 manager.go:113] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] starting
+I1214 20:09:52.943204     321 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1214 20:09:52.944080     408 manager.go:133] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] completed successfully in 1.347503ms
+I1214 20:09:52.938425     305 profiler.go:261] Continuous pprof profiling is disabled.
+I1214 20:09:52.945184     321 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1214 20:09:52.945209     321 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1214 20:09:52.945220     321 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1214 20:09:52.945235     321 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1214 20:09:52.945276     408 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1214 20:09:52.945623     321 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1214 20:09:52.945653     321 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1214 20:09:52.945663     321 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1214 20:09:52.945675     321 server.go:5625] [RemoteControl] Subscription callback triggered.
+I1214 20:09:52.945970     321 server.go:5628] [RemoteControl] RemoteControlEnabled value: false
+I1214 20:09:52.945988     321 server.go:7243] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1214 20:09:52.946000     321 server.go:6716] [RemoteControl] Resolved proxyServerURL: ""
+I1214 20:09:58.180948     445 auth_status_telemetry.go:81] [auth-status] reason=license_required rpc=get_auth_status valid=false
+I1214 20:10:09.406532     341 server.go:5108] Got signal terminated, shutting down
+I1214 20:10:09.406658     499 server.go:5144] Language server shutting down
+I1214 20:10:09.406797     499 server.go:4891] Deleted discovery file: /home/brandon_arriaga/.gemini/antigravity/daemon/hub_34999.json
+I1214 20:10:09.406919     499 server.go:5198] Waiting for migrations to complete to prevent partial migration state...
+E1214 20:10:09.423719      79 file_watcher.go:194] skipping empty or temp file: 

@@ -1,0 +1,10 @@
+[INSTALL] Using CDE pre-installed binary at /usr/bin/agy. Skipping update check.
+[INSTALL] Using CDE pre-installed binary at /usr/bin/agy. Skipping update check.
+[LAUNCH] Spawning /usr/bin/agy (v1.5.25) --hub --hub-port=34999 --app_data_dir=antigravity --add-dir=/home/brandon_arriaga
+[HUB STDOUT]   Antigravity server is running.
+[HUB STDOUT]   Server version:  2.38.0
+[HUB STDOUT]   CLI version:  1.5.25
+[HUB STDOUT]   ➜  Open in your browser:  http://localhost:34999/#t=a5fc528f21e6291d94377229ff9f49e8
+[HUB STDOUT]   Press Ctrl-C to stop the server.
+[LAUNCH] Server at http://127.0.0.1:34999 is READY after 3 attempt(s).
+[LAUNCH ERROR] Server process exited unexpectedly with code 0, signal null

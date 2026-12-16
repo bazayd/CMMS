@@ -1,0 +1,42 @@
+2026-12-16 19:48:39.560 [info] Extension host with pid 1601 started
+2026-12-16 19:48:39.567 [info] Lock '/home/brandon_arriaga/.codeoss/data/User/workspaceStorage/39d66ec4/vscode.lock': Lock acquired.
+2026-12-16 19:48:39.779 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-12-16 19:48:39.781 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-12-16 19:48:39.925 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-12-16 19:48:39.975 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-12-16 19:48:39.975 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-12-16 19:48:41.210 [info] Eager extensions activated
+2026-12-16 19:48:41.210 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 19:48:41.211 [info] ExtensionService#_doActivateExtension google.cloud-developer-environments-auth, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 19:48:41.211 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 19:48:41.212 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-12-16 19:48:41.212 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-12-16 19:48:41.213 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 19:48:41.214 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 19:48:41.214 [info] ExtensionService#_doActivateExtension google.google-antigravity, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 19:48:41.214 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 19:48:43.829 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2026-12-16 19:48:44.422 [info] ExtensionService#_doActivateExtension googlecloudtools.datacloud, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-12-16 19:48:46.687 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-16 19:48:46.687 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-16 19:48:46.688 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-16 19:48:48.207 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 19:48:52.167 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-12-16 19:57:15.933 [info] Extension host terminating: received terminate message from renderer
+2026-12-16 19:57:15.934 [info] Lock '/home/brandon_arriaga/.codeoss/data/User/workspaceStorage/39d66ec4/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-12-16 19:57:16.093 [error] Error: Channel has been closed
+	at n (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:133:3003)
+	at Object.info (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:133:3348)
+	at eN.info (/google/devshell/editor/code-oss-for-cloud-shell/extensions/json-language-features/client/dist/node/jsonClientMain.js:14:709)
+	at ChildProcess.<anonymous> (/google/devshell/editor/code-oss-for-cloud-shell/extensions/json-language-features/client/dist/node/jsonClientMain.js:19:48759)
+	at ChildProcess.emit (node:events:509:28)
+	at ChildProcess._handle.onexit (node:internal/child_process:295:12)
+2026-12-16 19:57:16.103 [error] Error: Channel has been closed
+	at r (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:133:2618)
+	at Object.appendLine (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:133:2757)
+	at P.logOutputMessage (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:2100381)
+	at P.error (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:2100272)
+	at ChildProcess.<anonymous> (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:2317508)
+	at ChildProcess.emit (node:events:509:28)
+	at ChildProcess._handle.onexit (node:internal/child_process:295:12)
+2026-12-16 19:57:16.115 [info] Extension host with pid 1601 exiting with code 0

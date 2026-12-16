@@ -1,0 +1,360 @@
+Starting background process...
+Background process started with PID 3150
+[INFO] 2026-12-16 19:58:19.969 PM -- [CoderAgentExecutor] Overriding workspace path to: /home/brandon_arriaga
+[ERROR] 2026-12-16 19:58:20.016 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-12-16 19:58:20.018 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-12-16 19:58:20.019 PM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Registering notification handlers for server 'data-agent-kit'. Capabilities: {
+  completions: {},
+  resources: { subscribe: true, listChanged: true },
+  tools: { listChanged: true }
+}
+Server 'data-agent-kit' supports tool updates. Listening for changes...
+Server 'data-agent-kit' supports resource updates. Listening for changes...
+Registering notification handlers for server 'notebooks'. Capabilities: { tools: { listChanged: true } }
+Server 'notebooks' supports tool updates. Listening for changes...
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/brandon_arriaga (Stopping at trusted root: /home/brandon_arriaga — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/brandon_arriaga stopping at /home/brandon_arriaga
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131102)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 5160.246718
+[INFO] 2026-12-16 19:58:25.893 PM -- [Config] Using CCPA Auth:
+[INFO] 2026-12-16 19:58:25.893 PM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/brandon_arriaga/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/brandon_arriaga/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+Authentication successful.
+[INFO] 2026-12-16 19:58:26.379 PM -- [Config] COMPUTE_ADC failed or not available: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.
+[ERROR] 2026-12-16 19:58:26.380 PM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462262:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462093:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466073:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466215:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 5 seconds...
+Starting background process...
+Background process started with PID 3244
+[INFO] 2026-12-16 19:58:32.803 PM -- [CoderAgentExecutor] Overriding workspace path to: /home/brandon_arriaga
+[ERROR] 2026-12-16 19:58:32.817 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-12-16 19:58:32.818 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-12-16 19:58:32.818 PM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Registering notification handlers for server 'data-agent-kit'. Capabilities: {
+  completions: {},
+  resources: { subscribe: true, listChanged: true },
+  tools: { listChanged: true }
+}
+Server 'data-agent-kit' supports tool updates. Listening for changes...
+Server 'data-agent-kit' supports resource updates. Listening for changes...
+Registering notification handlers for server 'notebooks'. Capabilities: { tools: { listChanged: true } }
+Server 'notebooks' supports tool updates. Listening for changes...
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/brandon_arriaga (Stopping at trusted root: /home/brandon_arriaga — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/brandon_arriaga stopping at /home/brandon_arriaga
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131102)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 4246.2554740000005
+[INFO] 2026-12-16 19:58:37.524 PM -- [Config] Using CCPA Auth:
+[INFO] 2026-12-16 19:58:37.525 PM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/brandon_arriaga/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/brandon_arriaga/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+Authentication successful.
+[INFO] 2026-12-16 19:58:37.947 PM -- [Config] COMPUTE_ADC failed or not available: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.
+[ERROR] 2026-12-16 19:58:37.947 PM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462262:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462093:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466073:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466215:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 10 seconds...
+Starting background process...
+Background process started with PID 3288
+[INFO] 2026-12-16 19:58:49.239 PM -- [CoderAgentExecutor] Overriding workspace path to: /home/brandon_arriaga
+[ERROR] 2026-12-16 19:58:49.253 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-12-16 19:58:49.254 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-12-16 19:58:49.255 PM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Registering notification handlers for server 'data-agent-kit'. Capabilities: {
+  completions: {},
+  resources: { subscribe: true, listChanged: true },
+  tools: { listChanged: true }
+}
+Server 'data-agent-kit' supports tool updates. Listening for changes...
+Server 'data-agent-kit' supports resource updates. Listening for changes...
+Registering notification handlers for server 'notebooks'. Capabilities: { tools: { listChanged: true } }
+Server 'notebooks' supports tool updates. Listening for changes...
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/brandon_arriaga (Stopping at trusted root: /home/brandon_arriaga — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/brandon_arriaga stopping at /home/brandon_arriaga
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131102)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 3288.796043
+[INFO] 2026-12-16 19:58:52.900 PM -- [Config] Using CCPA Auth:
+[INFO] 2026-12-16 19:58:52.900 PM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/brandon_arriaga/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/brandon_arriaga/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+Authentication successful.
+[INFO] 2026-12-16 19:58:53.351 PM -- [Config] COMPUTE_ADC failed or not available: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.
+[ERROR] 2026-12-16 19:58:53.352 PM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462262:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462093:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466073:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466215:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 20 seconds...
+Starting background process...
+Background process started with PID 3356
+[INFO] 2026-12-16 19:59:14.647 PM -- [CoderAgentExecutor] Overriding workspace path to: /home/brandon_arriaga
+[ERROR] 2026-12-16 19:59:14.660 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-12-16 19:59:14.662 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-12-16 19:59:14.662 PM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Registering notification handlers for server 'data-agent-kit'. Capabilities: {
+  completions: {},
+  resources: { subscribe: true, listChanged: true },
+  tools: { listChanged: true }
+}
+Server 'data-agent-kit' supports tool updates. Listening for changes...
+Server 'data-agent-kit' supports resource updates. Listening for changes...
+Registering notification handlers for server 'notebooks'. Capabilities: { tools: { listChanged: true } }
+Server 'notebooks' supports tool updates. Listening for changes...
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/brandon_arriaga (Stopping at trusted root: /home/brandon_arriaga — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/brandon_arriaga stopping at /home/brandon_arriaga
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131102)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 3172.9584590000004
+[INFO] 2026-12-16 19:59:18.209 PM -- [Config] Using CCPA Auth:
+[INFO] 2026-12-16 19:59:18.210 PM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/brandon_arriaga/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/brandon_arriaga/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+Authentication successful.
+[INFO] 2026-12-16 19:59:18.707 PM -- [Config] COMPUTE_ADC failed or not available: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.
+[ERROR] 2026-12-16 19:59:18.708 PM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462262:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462093:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466073:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466215:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 40 seconds...
+Starting background process...
+Background process started with PID 3408
+[INFO] 2026-12-16 20:00:00.054 PM -- [CoderAgentExecutor] Overriding workspace path to: /home/brandon_arriaga
+[ERROR] 2026-12-16 20:00:00.067 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-12-16 20:00:00.069 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-12-16 20:00:00.069 PM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Registering notification handlers for server 'data-agent-kit'. Capabilities: {
+  completions: {},
+  resources: { subscribe: true, listChanged: true },
+  tools: { listChanged: true }
+}
+Server 'data-agent-kit' supports tool updates. Listening for changes...
+Server 'data-agent-kit' supports resource updates. Listening for changes...
+Registering notification handlers for server 'notebooks'. Capabilities: { tools: { listChanged: true } }
+Server 'notebooks' supports tool updates. Listening for changes...
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/brandon_arriaga (Stopping at trusted root: /home/brandon_arriaga — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/brandon_arriaga stopping at /home/brandon_arriaga
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131102)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 3236.291386
+[INFO] 2026-12-16 20:00:03.736 PM -- [Config] Using CCPA Auth:
+[INFO] 2026-12-16 20:00:03.736 PM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/brandon_arriaga/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/brandon_arriaga/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+Authentication successful.
+[INFO] 2026-12-16 20:00:04.247 PM -- [Config] COMPUTE_ADC failed or not available: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.
+[ERROR] 2026-12-16 20:00:04.248 PM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462262:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462093:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466073:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466215:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 80 seconds...
+Starting background process...
+Background process started with PID 3844
+[INFO] 2026-12-16 20:01:25.549 PM -- [CoderAgentExecutor] Overriding workspace path to: /home/brandon_arriaga
+[ERROR] 2026-12-16 20:01:25.562 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-12-16 20:01:25.563 PM -- Warning: unexpected file /home/brandon_arriaga/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-12-16 20:01:25.563 PM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ignore file not found: /home/brandon_arriaga/.geminiignore, continue without it.
+Ignore file not found: /home/brandon_arriaga/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Registering notification handlers for server 'data-agent-kit'. Capabilities: {
+  completions: {},
+  resources: { subscribe: true, listChanged: true },
+  tools: { listChanged: true }
+}
+Server 'data-agent-kit' supports tool updates. Listening for changes...
+Server 'data-agent-kit' supports resource updates. Listening for changes...
+Registering notification handlers for server 'notebooks'. Capabilities: { tools: { listChanged: true } }
+Server 'notebooks' supports tool updates. Listening for changes...
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh complete.
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/brandon_arriaga (Stopping at trusted root: /home/brandon_arriaga — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/brandon_arriaga stopping at /home/brandon_arriaga
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131102)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/brandon_arriaga/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 3110.1443409999993
+[INFO] 2026-12-16 20:01:29.097 PM -- [Config] Using CCPA Auth:
+[INFO] 2026-12-16 20:01:29.097 PM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/brandon_arriaga/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/brandon_arriaga/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+Authentication successful.
+[INFO] 2026-12-16 20:01:29.390 PM -- [Config] COMPUTE_ADC failed or not available: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.
+[ERROR] 2026-12-16 20:01:29.391 PM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: Your current account is not eligible for Gemini Code Assist for individuals, the free version of Gemini Code Assist.. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462262:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:462093:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466073:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:466215:24)"
+}
+
+Process exited with code 1 and signal null
+Agent process failed to restart after 5 consecutive crashes

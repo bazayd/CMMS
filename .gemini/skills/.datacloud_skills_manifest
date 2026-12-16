@@ -1,0 +1,89 @@
+{
+  "bundleChecksum": "5c9b8fdec49d33414355ee029b1081b085fc98961ca4e052d3f00f935987aa8a",
+  "skills": {
+    "accidental-data-loss-prevention": {
+      "status": "installed",
+      "checksum": "b8f858f8143114ed9189b29ea8af1672378d66db3b8c92c5ec1b23712141ef1b"
+    },
+    "bigquery-data-transfer-service": {
+      "status": "installed",
+      "checksum": "cec4916d55905cd47713cadafe3e2d01117c56ab33b5541a317610df5686196a"
+    },
+    "building-data-apps": {
+      "status": "installed",
+      "checksum": "84fe4db0d4100f6644d4041c293c4fbcbf9a49d2a79743626c721d3634e9f46f"
+    },
+    "cloud-databases-onboarding": {
+      "status": "installed",
+      "checksum": "797f32adbc66890f1479eb061a55aef08877aa626937b27257cd2d584de3aa3d"
+    },
+    "data-autocleaning": {
+      "status": "installed",
+      "checksum": "115ae16681c9389fe9144a2320c8bc11a5b6ee6786ed53a502d42d0fb16eb3bc"
+    },
+    "dataform-bigquery": {
+      "status": "installed",
+      "checksum": "06897d683c91469c4cbc84cd9cc623650b9bfccca3cb9897243aefe653a4de9a"
+    },
+    "dbt-bigquery": {
+      "status": "installed",
+      "checksum": "b3ccd61be8ab20cc30cc9a11c771c37195737a05d78ec3fa95dba52b1f3141f8"
+    },
+    "discover-assets": {
+      "status": "installed",
+      "checksum": "654926f7233649aa4cadcd342dcebdadad321ce81fa29d95acdcf1f1f0e44fd1"
+    },
+    "enforcing-resource-attribution": {
+      "status": "installed",
+      "checksum": "57ab793ec2578af4541c7a5b74df1c05d53872f59f8735806a2464422422ddea"
+    },
+    "gcp-data-pipelines": {
+      "status": "installed",
+      "checksum": "91f597dfe152158b6598425a5d906d8e226f0a117b05e79b5563f147b513f284"
+    },
+    "gcp-dataflow": {
+      "status": "installed",
+      "checksum": "36a8e1578c0ada03fb1d532aaf0a503657b0ad507f3f2fb60cefb7d34b611a83"
+    },
+    "gcp-pipeline-orchestration": {
+      "status": "installed",
+      "checksum": "6d0fca2b839c98c6198f2442a6f859f76153efb0bf01774f07a35e19a1673484"
+    },
+    "gcp-pipeline-resource-provisioning": {
+      "status": "installed",
+      "checksum": "c7d31d4e4f5da4d7f3c79c717e8213a402085f5a9e6ecc2cebf6821cb8e02400"
+    },
+    "gcp-spark": {
+      "status": "installed",
+      "checksum": "946ab36186aed1b3c8822c01af8bc32a671d69f6bc2ebd2bdd0fd0267d16de17"
+    },
+    "gcp-spark-observability": {
+      "status": "installed",
+      "checksum": "cd547df27a6dd9c14b77d689f7dcd26ba3810b8349d519590201b771c9c1c89f"
+    },
+    "gcp-spark-troubleshooting": {
+      "status": "installed",
+      "checksum": "96ee8b79da9ccf4cc6d23020df9fc697704c9c6a0bc4b6e184934a43cb2b6937"
+    },
+    "managing-python-dependencies": {
+      "status": "installed",
+      "checksum": "f245a61524e13c81fcbbc03077da33f7f0d8c5d3981f1d59a7cdc12a55893c36"
+    },
+    "ml-best-practices": {
+      "status": "installed",
+      "checksum": "d3f2134aed8ce5865776363a5e0d704de0166970bca121ace8bdfaa28c8cf213"
+    },
+    "notebook-guidance": {
+      "status": "installed",
+      "checksum": "e6c9f78b7ac1a844465d6c9b45d4849e3e3355650e6d2825a68abbf204300f94"
+    },
+    "schema-mapping": {
+      "status": "installed",
+      "checksum": "65a6eb7defcc4add814771cac2de7365349e3ab5b9dc36634a2f913262c98a1a"
+    },
+    "skill-repair": {
+      "status": "installed",
+      "checksum": "276efcab0cdeb25cb412644bcf0fd5fb827f4873b44a6ba24f4e49e035d25c3e"
+    }
+  }
+}

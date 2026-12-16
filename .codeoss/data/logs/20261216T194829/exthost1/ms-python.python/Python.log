@@ -1,0 +1,33 @@
+2026-12-16 19:48:48.106 [warning] Dir "/home/brandon_arriaga/.pixi/envs" is not watchable (directory does not exist)
+2026-12-16 19:48:49.958 [info] Starting Environment refresh
+2026-12-16 19:48:49.958 [info] Searching for interpreters in posix paths locator
+2026-12-16 19:48:49.969 [info] Searching for pyenv environments
+2026-12-16 19:48:49.969 [info] Searching for conda environments
+2026-12-16 19:48:49.970 [info] Searching for global virtual environments
+2026-12-16 19:48:49.970 [info] Searching for custom virtual environments
+2026-12-16 19:48:49.996 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-12-16 19:48:49.997 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-12-16 19:48:50.001 [info] pyenv is not installed
+2026-12-16 19:48:50.001 [info] Finished searching for pyenv environments: 42 milliseconds
+2026-12-16 19:48:50.004 [info] Finished searching for custom virtual envs: 42 milliseconds
+2026-12-16 19:48:50.015 [info] > conda info --json
+2026-12-16 19:48:50.032 [info] > hatch env show --json
+2026-12-16 19:48:50.032 [info] cwd: .
+2026-12-16 19:48:50.062 [info] Finished searching for global virtual envs: 101 milliseconds
+2026-12-16 19:48:50.074 [info] > pyenv which python
+2026-12-16 19:48:50.074 [info] cwd: .
+2026-12-16 19:48:50.100 [info] Found: /bin/python --> /bin/python3.12
+2026-12-16 19:48:50.103 [info] Found: /bin/python3 --> /bin/python3.12
+2026-12-16 19:48:50.103 [info] Found: /bin/python3.12 --> /bin/python3.12
+2026-12-16 19:48:50.121 [info] Found: /usr/bin/python --> /usr/bin/python3.12
+2026-12-16 19:48:50.122 [info] Found: /usr/bin/python3 --> /usr/bin/python3.12
+2026-12-16 19:48:50.122 [info] Found: /usr/bin/python3.12 --> /usr/bin/python3.12
+2026-12-16 19:48:50.184 [info] Finished searching for interpreters in posix paths locator: 217 milliseconds
+2026-12-16 19:48:50.184 [info] > /bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-12-16 19:48:50.300 [info] > /usr/bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-12-16 19:48:50.300 [info] Environments refresh paths discovered (event): 348 milliseconds
+2026-12-16 19:48:50.300 [info] Environments refresh paths discovered: 348 milliseconds
+2026-12-16 19:48:50.441 [info] Environments refresh finished (event): 489 milliseconds
+2026-12-16 19:48:50.455 [info] Environment refresh took 502 milliseconds
+2026-12-16 19:48:50.461 [info] Python interpreter path: /bin/python
+2026-12-16 19:48:52.783 [info] Starting Jedi language server for brandon_arriaga.

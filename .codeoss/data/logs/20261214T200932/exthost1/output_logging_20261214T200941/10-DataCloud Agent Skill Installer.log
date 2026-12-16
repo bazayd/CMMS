@@ -1,0 +1,66 @@
+[2026-12-14T20:09:47.979Z] Activating Agent Skill Installer
+[2026-12-14T20:09:47.991Z] appName: Code OSS for Cloud Shell, ideType: 6
+[2026-12-14T20:09:47.991Z] Profile antigravity-ide is NOT active
+[2026-12-14T20:09:47.991Z] Profile antigravity is NOT active
+[2026-12-14T20:09:47.991Z] Profile jetski is NOT active
+[2026-12-14T20:09:47.991Z] Profile cursor is NOT active
+[2026-12-14T20:09:47.991Z] Profile kiro is NOT active
+[2026-12-14T20:09:47.991Z] Profile copilot is NOT active
+[2026-12-14T20:09:47.991Z] Profile gemini-code-assist is active
+[2026-12-14T20:09:47.991Z] appName: Code OSS for Cloud Shell, ideType: 6
+[2026-12-14T20:09:47.991Z] Profile antigravity-ide is NOT active
+[2026-12-14T20:09:47.991Z] Profile antigravity is NOT active
+[2026-12-14T20:09:47.991Z] Profile jetski is NOT active
+[2026-12-14T20:09:47.991Z] Profile cursor is NOT active
+[2026-12-14T20:09:47.991Z] Profile kiro is NOT active
+[2026-12-14T20:09:47.991Z] Profile copilot is NOT active
+[2026-12-14T20:09:47.991Z] Profile gemini-code-assist is active
+[2026-12-14T20:09:52.835Z] Checking skills for Gemini Code Assist in /home/brandon_arriaga/.gemini/skills. Force=false
+[2026-12-14T20:09:52.840Z] No previous manifest found or it was invalid.
+[2026-12-14T20:09:52.845Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills
+[2026-12-14T20:09:52.860Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/accidental-data-loss-prevention
+[2026-12-14T20:09:52.860Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/bigquery-data-transfer-service
+[2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/cloud-databases-onboarding
+[2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/data-autocleaning
+[2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/dataform-bigquery
+[2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/dbt-bigquery
+[2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/discover-assets
+[2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/enforcing-resource-attribution
+[2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-data-pipelines
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/building-data-apps
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-dataflow
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-pipeline-orchestration
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-pipeline-resource-provisioning
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-spark
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-spark-observability
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-spark-troubleshooting
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/managing-python-dependencies
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/ml-best-practices
+[2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/notebook-guidance
+[2026-12-14T20:09:52.863Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/schema-mapping
+[2026-12-14T20:09:52.863Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/skill-repair
+[2026-12-14T20:09:52.908Z] Copied skill accidental-data-loss-prevention to /home/brandon_arriaga/.gemini/skills/accidental-data-loss-prevention
+[2026-12-14T20:09:52.911Z] Copied skill dataform-bigquery to /home/brandon_arriaga/.gemini/skills/dataform-bigquery
+[2026-12-14T20:09:52.914Z] Copied skill enforcing-resource-attribution to /home/brandon_arriaga/.gemini/skills/enforcing-resource-attribution
+[2026-12-14T20:09:52.915Z] Copied skill dbt-bigquery to /home/brandon_arriaga/.gemini/skills/dbt-bigquery
+[2026-12-14T20:09:52.916Z] Copied skill discover-assets to /home/brandon_arriaga/.gemini/skills/discover-assets
+[2026-12-14T20:09:52.920Z] Copied skill gcp-data-pipelines to /home/brandon_arriaga/.gemini/skills/gcp-data-pipelines
+[2026-12-14T20:09:52.921Z] Copied skill managing-python-dependencies to /home/brandon_arriaga/.gemini/skills/managing-python-dependencies
+[2026-12-14T20:09:52.923Z] Copied skill ml-best-practices to /home/brandon_arriaga/.gemini/skills/ml-best-practices
+[2026-12-14T20:09:52.925Z] Copied skill notebook-guidance to /home/brandon_arriaga/.gemini/skills/notebook-guidance
+[2026-12-14T20:09:52.926Z] Copied skill schema-mapping to /home/brandon_arriaga/.gemini/skills/schema-mapping
+[2026-12-14T20:09:52.930Z] Copied skill skill-repair to /home/brandon_arriaga/.gemini/skills/skill-repair
+[2026-12-14T20:09:52.954Z] Copied skill bigquery-data-transfer-service to /home/brandon_arriaga/.gemini/skills/bigquery-data-transfer-service
+[2026-12-14T20:09:52.955Z] Copied skill data-autocleaning to /home/brandon_arriaga/.gemini/skills/data-autocleaning
+[2026-12-14T20:09:52.957Z] Copied skill gcp-pipeline-resource-provisioning to /home/brandon_arriaga/.gemini/skills/gcp-pipeline-resource-provisioning
+[2026-12-14T20:09:52.958Z] Copied skill gcp-spark-observability to /home/brandon_arriaga/.gemini/skills/gcp-spark-observability
+[2026-12-14T20:09:52.960Z] Copied skill cloud-databases-onboarding to /home/brandon_arriaga/.gemini/skills/cloud-databases-onboarding
+[2026-12-14T20:09:52.966Z] Copied skill gcp-pipeline-orchestration to /home/brandon_arriaga/.gemini/skills/gcp-pipeline-orchestration
+[2026-12-14T20:09:52.967Z] Copied skill building-data-apps to /home/brandon_arriaga/.gemini/skills/building-data-apps
+[2026-12-14T20:09:52.969Z] Copied skill gcp-dataflow to /home/brandon_arriaga/.gemini/skills/gcp-dataflow
+[2026-12-14T20:09:52.971Z] Copied skill gcp-spark to /home/brandon_arriaga/.gemini/skills/gcp-spark
+[2026-12-14T20:09:52.973Z] Copied skill gcp-spark-troubleshooting to /home/brandon_arriaga/.gemini/skills/gcp-spark-troubleshooting
+[2026-12-14T20:09:52.974Z] Finished copying skills to /home/brandon_arriaga/.gemini/skills. Updated 21 skills.
+[2026-12-14T20:09:52.976Z] Installation completed. Manifest updated.
+[2026-12-14T20:09:52.977Z] Syncing telemetry hooks for gemini-code-assist. Telemetry enabled: true
+[2026-12-14T20:09:52.989Z] Hook plugin for gemini-code-assist installed successfully to /home/brandon_arriaga/.gemini/config/plugins/googlecloudtools.datacloud_telemetry

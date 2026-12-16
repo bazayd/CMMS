@@ -1,0 +1,7 @@
+2026-12-16 21:44:01.048 [warning] Dir "/home/brandon_arriaga/.pixi/envs" is not watchable (directory does not exist)
+2026-12-16 21:44:02.545 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-12-16 21:44:02.586 [info] > conda info --json
+2026-12-16 21:44:02.589 [info] Python interpreter path: /bin/python
+2026-12-16 21:44:02.848 [info] > pyenv which python
+2026-12-16 21:44:02.848 [info] cwd: .
+2026-12-16 21:44:05.043 [info] Starting Jedi language server for brandon_arriaga.

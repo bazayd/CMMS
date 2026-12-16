@@ -1,0 +1,15 @@
+{
+  "plugins": {
+    "google-cloud-developer": {
+      "enabled": true
+    },
+    "swarm": {
+      "enabled": true
+    }
+  },
+  "userSettings": {
+    "permissionGrantsV2Migrated": true,
+    "remoteControlHostname": "cs-156706163134-default-frozen-corona",
+    "sandboxEnabledAtV2Migration": true
+  }
+}

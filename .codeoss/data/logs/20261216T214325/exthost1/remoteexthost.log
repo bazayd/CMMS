@@ -1,0 +1,36 @@
+2026-12-16 21:43:52.170 [info] Extension host with pid 1790 started
+2026-12-16 21:43:52.170 [error] Error: EEXIST: file already exists, open '/home/brandon_arriaga/.codeoss/data/User/workspaceStorage/39d66ec4/vscode.lock'
+2026-12-16 21:43:52.171 [info] Lock '/home/brandon_arriaga/.codeoss/data/User/workspaceStorage/39d66ec4/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-12-16 21:43:52.173 [info] Lock '/home/brandon_arriaga/.codeoss/data/User/workspaceStorage/39d66ec4/vscode.lock': The pid 2558 appears to be gone.
+2026-12-16 21:43:52.173 [info] Lock '/home/brandon_arriaga/.codeoss/data/User/workspaceStorage/39d66ec4/vscode.lock': Deleting a stale lock.
+2026-12-16 21:43:52.184 [info] Lock '/home/brandon_arriaga/.codeoss/data/User/workspaceStorage/39d66ec4/vscode.lock': Lock acquired.
+2026-12-16 21:43:52.397 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-12-16 21:43:52.399 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-12-16 21:43:52.581 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-12-16 21:43:52.638 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-12-16 21:43:52.638 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-12-16 21:43:55.082 [info] Eager extensions activated
+2026-12-16 21:43:55.082 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 21:43:55.083 [info] ExtensionService#_doActivateExtension google.cloud-developer-environments-auth, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 21:43:55.084 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 21:43:55.084 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-12-16 21:43:55.085 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-12-16 21:43:55.085 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 21:43:55.085 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 21:43:55.086 [info] ExtensionService#_doActivateExtension google.google-antigravity, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 21:43:55.087 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 21:43:57.261 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2026-12-16 21:43:57.671 [info] ExtensionService#_doActivateExtension googlecloudtools.datacloud, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-12-16 21:43:59.748 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-16 21:43:59.749 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-16 21:43:59.749 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-16 21:44:01.070 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'
+2026-12-16 21:44:05.070 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-12-16 21:50:06.503 [warning] [Decorations] CAPPING events from decorations provider vscode.git 353
+2026-12-16 21:50:06.665 [warning] [Decorations] CAPPING events from decorations provider vscode.git 353
+2026-12-16 21:50:30.306 [warning] [Decorations] CAPPING events from decorations provider vscode.git 356
+2026-12-16 21:50:30.624 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2026-12-16 21:50:30.624 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2026-12-16 21:50:31.368 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2026-12-16 21:50:31.369 [info] ExtensionService#_doActivateExtension vscode.mermaid-markdown-features, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2026-12-16 21:50:35.911 [warning] [Decorations] CAPPING events from decorations provider vscode.git 358

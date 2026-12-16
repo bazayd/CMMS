@@ -1,0 +1,150 @@
+2026-12-14 20:09:49.349 [info] [OnboardingStatus] Updating context key 'gDataCloud.alreadyOnboarded' to false
+2026-12-14 20:09:49.349 [info] Getting gcloud config internal...
+2026-12-14 20:09:49.349 [info] Checking for gcloud binary path...
+2026-12-14 20:09:49.349 [info] Executing: which gcloud
+2026-12-14 20:09:49.349 [info] Getting gcloud config internal...
+2026-12-14 20:09:49.349 [info] Checking for gcloud binary path...
+2026-12-14 20:09:49.349 [info] Executing: which gcloud
+2026-12-14 20:09:49.349 [info] Activating bigquery
+2026-12-14 20:09:49.349 [info] ConversationalAnalyticsPlugin activated
+2026-12-14 20:09:49.349 [info] ConversationalAnalyticsPlugin: activate finished
+2026-12-14 20:09:49.349 [info] Activating Databases
+2026-12-14 20:09:49.349 [info] Activating Catalog Feature
+2026-12-14 20:09:49.349 [info] Registering Dataplex Project adapter unconditionally.
+2026-12-14 20:09:49.349 [info] Data Product adapters registered.
+2026-12-14 20:09:49.349 [info] Bigtable adapters registered.
+2026-12-14 20:09:49.349 [info] Activating dataplex universal catalog
+2026-12-14 20:09:49.349 [info] Activating dataproc
+2026-12-14 20:09:49.349 [info] Activating spark resource tree
+2026-12-14 20:09:49.349 [info] SparkMonitorPlugin: Activating...
+2026-12-14 20:09:49.349 [info] SparkMonitorPlugin: State change - experiment: true, setting: true, overall: true
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile antigravity-ide is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile antigravity is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile jetski is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile cursor is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile kiro is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile copilot is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile gemini-code-assist is active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile antigravity-ide is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile antigravity is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile jetski is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile cursor is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile kiro is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile copilot is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.978Z] Profile gemini-code-assist is active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.979Z] Activating Agent Skill Installer
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile antigravity-ide is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile antigravity is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile jetski is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile cursor is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile kiro is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile copilot is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile gemini-code-assist is active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile antigravity-ide is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile antigravity is NOT active
+2026-12-14 20:09:49.349 [info] [2026-12-14T20:09:47.991Z] Profile jetski is NOT active
+2026-12-14 20:09:49.350 [info] [2026-12-14T20:09:47.991Z] Profile cursor is NOT active
+2026-12-14 20:09:49.350 [info] [2026-12-14T20:09:47.991Z] Profile kiro is NOT active
+2026-12-14 20:09:49.350 [info] [2026-12-14T20:09:47.991Z] Profile copilot is NOT active
+2026-12-14 20:09:49.350 [info] [2026-12-14T20:09:47.991Z] Profile gemini-code-assist is active
+2026-12-14 20:09:49.350 [info] MCP config plugin: ideType: 6
+2026-12-14 20:09:49.350 [info] [AntigravityMcpConfigPlugin] MCP config path: /home/brandon_arriaga/.gemini/settings.json
+2026-12-14 20:09:49.350 [info] SparkHubSampleServer listening on port 49881
+2026-12-14 20:09:49.350 [info] Executing: gcloud config config-helper --format json
+2026-12-14 20:09:49.350 [info] Executing: gcloud config config-helper --format json
+2026-12-14 20:09:49.350 [info] [OnboardingPlugin] Cloud Code extension or Cloud Shell/Workstations detected. Skipping automatic onboarding.
+2026-12-14 20:09:49.350 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-dataAgentKit-codeossforcloudshell.sock
+2026-12-14 20:09:49.350 [info] [MCP Registry] Server 'dataAgentKit' listening on IPC socket: /tmp/datacloud-mcp-dataAgentKit-codeossforcloudshell.sock
+2026-12-14 20:09:49.350 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-notebooks-1614.sock
+2026-12-14 20:09:49.350 [info] [MCP Registry] Server 'notebooks' listening on IPC socket: /tmp/datacloud-mcp-notebooks-1614.sock
+2026-12-14 20:09:49.350 [info] MCP config plugin: MCP config key: mcpServers
+2026-12-14 20:09:49.350 [info] Determined Data Agent Kit MCP socket path: dataAgentKit-codeossforcloudshell
+2026-12-14 20:09:49.350 [info] [AgyPluginInstaller] Running agy plugin install data-agent-kit-plugin
+2026-12-14 20:09:49.516 [info] Installed notebooks and Data Agent Kit MCP servers configuration in /home/brandon_arriaga/.gemini/settings.json
+2026-12-14 20:09:49.517 [info] MCP config plugin: ideType: 6
+2026-12-14 20:09:49.522 [info] Activation took 1655 ms
+2026-12-14 20:09:51.224 [info] [AgyPluginInstaller] Installing from the marketplace failed, trying GitHub: Command failed: agy plugin install data-agent-kit-plugin
+Error: install target must be a directory or <plugin>@<marketplace>: data-agent-kit-plugin
+
+2026-12-14 20:09:51.287 [info] [AgyPluginInstaller] Running agy plugin install https://github.com/GoogleCloudPlatform/data-agent-kit-plugin
+2026-12-14 20:09:51.353 [info] SparkMonitorPlugin: Wrote filter config file with value: true
+2026-12-14 20:09:51.441 [info] MCP config plugin: MCP config key: mcpServers
+2026-12-14 20:09:51.619 [info] Applying local runtime experiment overrides: [{"name":"DatacloudDataplex__enable_bigtable_adapter","boolValue":true}]
+2026-12-14 20:09:52.836 [info] [2026-12-14T20:09:52.835Z] Checking skills for Gemini Code Assist in /home/brandon_arriaga/.gemini/skills. Force=false
+2026-12-14 20:09:52.840 [info] [2026-12-14T20:09:52.840Z] No previous manifest found or it was invalid.
+2026-12-14 20:09:52.845 [info] [2026-12-14T20:09:52.845Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills
+2026-12-14 20:09:52.860 [info] [2026-12-14T20:09:52.860Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/accidental-data-loss-prevention
+2026-12-14 20:09:52.861 [info] [2026-12-14T20:09:52.860Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/bigquery-data-transfer-service
+2026-12-14 20:09:52.861 [info] [2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/cloud-databases-onboarding
+2026-12-14 20:09:52.861 [info] [2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/data-autocleaning
+2026-12-14 20:09:52.861 [info] [2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/dataform-bigquery
+2026-12-14 20:09:52.861 [info] [2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/dbt-bigquery
+2026-12-14 20:09:52.861 [info] [2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/discover-assets
+2026-12-14 20:09:52.861 [info] [2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/enforcing-resource-attribution
+2026-12-14 20:09:52.861 [info] [2026-12-14T20:09:52.861Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-data-pipelines
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/building-data-apps
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-dataflow
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-pipeline-orchestration
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-pipeline-resource-provisioning
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-spark
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-spark-observability
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/gcp-spark-troubleshooting
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/managing-python-dependencies
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/ml-best-practices
+2026-12-14 20:09:52.862 [info] [2026-12-14T20:09:52.862Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/notebook-guidance
+2026-12-14 20:09:52.863 [info] [2026-12-14T20:09:52.863Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/schema-mapping
+2026-12-14 20:09:52.863 [info] [2026-12-14T20:09:52.863Z] Ensured destination directory exists: /home/brandon_arriaga/.gemini/skills/skill-repair
+2026-12-14 20:09:52.908 [info] [2026-12-14T20:09:52.908Z] Copied skill accidental-data-loss-prevention to /home/brandon_arriaga/.gemini/skills/accidental-data-loss-prevention
+2026-12-14 20:09:52.911 [info] [2026-12-14T20:09:52.911Z] Copied skill dataform-bigquery to /home/brandon_arriaga/.gemini/skills/dataform-bigquery
+2026-12-14 20:09:52.914 [info] [2026-12-14T20:09:52.914Z] Copied skill enforcing-resource-attribution to /home/brandon_arriaga/.gemini/skills/enforcing-resource-attribution
+2026-12-14 20:09:52.915 [info] [2026-12-14T20:09:52.915Z] Copied skill dbt-bigquery to /home/brandon_arriaga/.gemini/skills/dbt-bigquery
+2026-12-14 20:09:52.916 [info] [2026-12-14T20:09:52.916Z] Copied skill discover-assets to /home/brandon_arriaga/.gemini/skills/discover-assets
+2026-12-14 20:09:52.920 [info] [2026-12-14T20:09:52.920Z] Copied skill gcp-data-pipelines to /home/brandon_arriaga/.gemini/skills/gcp-data-pipelines
+2026-12-14 20:09:52.921 [info] [2026-12-14T20:09:52.921Z] Copied skill managing-python-dependencies to /home/brandon_arriaga/.gemini/skills/managing-python-dependencies
+2026-12-14 20:09:52.923 [info] [2026-12-14T20:09:52.923Z] Copied skill ml-best-practices to /home/brandon_arriaga/.gemini/skills/ml-best-practices
+2026-12-14 20:09:52.925 [info] [2026-12-14T20:09:52.925Z] Copied skill notebook-guidance to /home/brandon_arriaga/.gemini/skills/notebook-guidance
+2026-12-14 20:09:52.927 [info] [2026-12-14T20:09:52.926Z] Copied skill schema-mapping to /home/brandon_arriaga/.gemini/skills/schema-mapping
+2026-12-14 20:09:52.930 [info] [2026-12-14T20:09:52.930Z] Copied skill skill-repair to /home/brandon_arriaga/.gemini/skills/skill-repair
+2026-12-14 20:09:52.954 [info] [2026-12-14T20:09:52.954Z] Copied skill bigquery-data-transfer-service to /home/brandon_arriaga/.gemini/skills/bigquery-data-transfer-service
+2026-12-14 20:09:52.956 [info] [2026-12-14T20:09:52.955Z] Copied skill data-autocleaning to /home/brandon_arriaga/.gemini/skills/data-autocleaning
+2026-12-14 20:09:52.957 [info] [2026-12-14T20:09:52.957Z] Copied skill gcp-pipeline-resource-provisioning to /home/brandon_arriaga/.gemini/skills/gcp-pipeline-resource-provisioning
+2026-12-14 20:09:52.958 [info] [2026-12-14T20:09:52.958Z] Copied skill gcp-spark-observability to /home/brandon_arriaga/.gemini/skills/gcp-spark-observability
+2026-12-14 20:09:52.960 [info] [2026-12-14T20:09:52.960Z] Copied skill cloud-databases-onboarding to /home/brandon_arriaga/.gemini/skills/cloud-databases-onboarding
+2026-12-14 20:09:52.966 [info] [2026-12-14T20:09:52.966Z] Copied skill gcp-pipeline-orchestration to /home/brandon_arriaga/.gemini/skills/gcp-pipeline-orchestration
+2026-12-14 20:09:52.968 [info] [2026-12-14T20:09:52.967Z] Copied skill building-data-apps to /home/brandon_arriaga/.gemini/skills/building-data-apps
+2026-12-14 20:09:52.969 [info] [2026-12-14T20:09:52.969Z] Copied skill gcp-dataflow to /home/brandon_arriaga/.gemini/skills/gcp-dataflow
+2026-12-14 20:09:52.972 [info] [2026-12-14T20:09:52.971Z] Copied skill gcp-spark to /home/brandon_arriaga/.gemini/skills/gcp-spark
+2026-12-14 20:09:52.973 [info] [2026-12-14T20:09:52.973Z] Copied skill gcp-spark-troubleshooting to /home/brandon_arriaga/.gemini/skills/gcp-spark-troubleshooting
+2026-12-14 20:09:52.974 [info] [2026-12-14T20:09:52.974Z] Finished copying skills to /home/brandon_arriaga/.gemini/skills. Updated 21 skills.
+2026-12-14 20:09:52.977 [info] [2026-12-14T20:09:52.976Z] Installation completed. Manifest updated.
+2026-12-14 20:09:52.979 [info] [2026-12-14T20:09:52.977Z] Syncing telemetry hooks for gemini-code-assist. Telemetry enabled: true
+2026-12-14 20:09:52.989 [info] [2026-12-14T20:09:52.989Z] Hook plugin for gemini-code-assist installed successfully to /home/brandon_arriaga/.gemini/config/plugins/googlecloudtools.datacloud_telemetry
+2026-12-14 20:09:53.710 [info] [AgyPluginInstaller] Cloning plugin from https://github.com/GoogleCloudPlatform/data-agent-kit-plugin.git...
+  [ok]    dak
+          ✔ skills      : 44 installed (accidental-data-loss-prevention, bigquery-ai-ml, bigquery-bigframes, bigquery-data-transfer-service, bigquery-entity-resolution, bigquery-graph-author, bigquery-graph-query, bigquery-observability, bigquery-optimization, bigquery-troubleshooting, bigtable-basics, building-data-apps, cloud-databases-onboarding, curate-context, dak-setup, data-autocleaning, dataform-bigquery, dbt-bigquery, discover-assets, enforcing-resource-attribution, federate-lakehouse-catalog, gcp-composer-troubleshooting, gcp-data-pipelines, gcp-dataflow, gcp-managed-airflow-dag-authoring, gcp-managed-airflow-migrations, gcp-managed-airflow-recommendations, gcp-managed-spark-upgrades, gcp-pipeline-orchestration, gcp-pipeline-provisioning, gcp-spark, gcp-spark-observability, gcp-spark-troubleshooting, gcs-security-assessment, google-cloud-storage-basics, google-cloud-storage-bucket-architect, google-cloud-storage-fuse, managed-mlflow-cli, managed-mlflow-notebook, managing-python-dependencies, ml-best-practices, notebook-guidance, resolving-mcp-region-configs, schema-mapping)
+          ✔ mcpServers  : 15 installed (dak-alloydb, dak-bigquery, dak-bigtable, dak-bigtable-data, dak-cloudsql, dak-composer, dak-data-agent-kit, dak-dataflow, dak-dataform, dak-firestore, dak-gcs, dak-kc, dak-notebook, dak-spanner, dak-spark)
+          ✔ hooks       : 2 installed (dak-setup-sync, dak-telemetry)
+          Installed to /home/brandon_arriaga/.gemini/config/plugins/dak
+2026-12-14 20:09:53.796 [info] [AgyPluginInstaller] Running /google/devshell/editor/code-oss-for-cloud-shell/node /home/brandon_arriaga/.gemini/config/plugins/dak/skills/dak-setup/scripts/dak-setup.js sync
+2026-12-14 20:09:53.840 [info] AlloyDB adapters registered.
+2026-12-14 20:09:53.840 [info] Spanner adapters registered.
+2026-12-14 20:09:53.840 [info] Cloud SQL adapters registered.
+2026-12-14 20:09:53.840 [info] BigQuery adapters registered.
+2026-12-14 20:09:53.840 [info] BigLake adapters registered.
+2026-12-14 20:09:53.840 [info] Firestore adapters registered.
+2026-12-14 20:09:53.840 [info] SparkMonitorPlugin: State change - experiment: true, setting: true, overall: true
+2026-12-14 20:09:53.840 [info] MCP config plugin: ideType: 6
+2026-12-14 20:09:53.844 [info] MCP config plugin: MCP config key: mcpServers
+2026-12-14 20:09:53.922 [info] SparkMonitorPlugin: Wrote filter config file with value: true
+2026-12-14 20:09:54.244 [info] [AgyPluginInstaller] {"injectSteps":[{"ephemeralMessage":"Successfully updated the Data Agent Kit plugin to match its configuration.\nA restart is required for the update to take effect.\n"}]}
+2026-12-14 20:10:09.466 [info] Deactivating bigquery
+2026-12-14 20:10:09.467 [info] Deactivating GCS
+2026-12-14 20:10:09.467 [info] Deactivating Databases
+2026-12-14 20:10:09.467 [info] Deactivating Catalog Feature
+2026-12-14 20:10:09.467 [info] Deactivating dataproc
+2026-12-14 20:10:09.467 [info] SparkMonitorPlugin: Deactivating...
+2026-12-14 20:10:09.467 [info] Deactivating settings
