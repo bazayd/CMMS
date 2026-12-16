@@ -10,3 +10,5 @@
 2026-12-16 21:43:51.060 [info] [127.0.0.1][7d8adf31][ExtensionHostConnection] <1790> Launched Extension Host Process.
 2026-12-16 21:43:51.607 [info] [127.0.0.1][7d8adf31][ExtensionHostConnection] <1790> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
 
+2026-12-16 21:56:17.032 [info] [127.0.0.1][f698dc8b][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-12-16 21:56:17.381 [info] [127.0.0.1][7d8adf31][ExtensionHostConnection] <1790> Extension Host Process exited with code: 0, signal: null.

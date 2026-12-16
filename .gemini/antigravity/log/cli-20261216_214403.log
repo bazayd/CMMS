@@ -121,3 +121,8 @@ I1216 21:44:03.769853     306 manager.go:95] Migration [MIGRATION_ID_PERMISSION_
 I1216 21:44:08.768154     364 auth_status_telemetry.go:81] [auth-status] reason=license_required rpc=get_auth_status valid=false
 I1216 21:50:03.314749     785 model_configs.go:239] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
 I1216 21:55:03.315419    1133 model_configs.go:239] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1216 21:56:17.158682     220 server.go:5108] Got signal terminated, shutting down
+I1216 21:56:17.158822    1210 server.go:5144] Language server shutting down
+I1216 21:56:17.158960    1210 server.go:4891] Deleted discovery file: /home/brandon_arriaga/.gemini/antigravity/daemon/hub_36925.json
+I1216 21:56:17.159054    1210 server.go:5198] Waiting for migrations to complete to prevent partial migration state...
+E1216 21:56:17.170938     165 file_watcher.go:194] skipping empty or temp file: 
