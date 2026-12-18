@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CMMS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bf0aa4411887331a2b3ce97d594d84817b632145")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+689846f44e8ddf41fe733fbe12c5305ad1a8842c")]
 [assembly: System.Reflection.AssemblyProductAttribute("CMMS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CMMS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
