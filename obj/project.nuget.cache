@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q3xX9RtvuwE=",
+  "success": true,
+  "projectFilePath": "/home/brandon_arriaga/projects/CMMS/CMMS.csproj",
+  "expectedPackageFiles": [
+    "/home/brandon_arriaga/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.16/microsoft.aspnetcore.app.internal.assets.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}
